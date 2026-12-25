@@ -1,0 +1,6 @@
+{
+  "name": "Al-Noor Quran Academy",
+  "description": "Online Quran learning platform connecting families in Pakistan and worldwide with qualified teachers for Tajweed, Hifz, Translation, Tafseer, and Islamic Studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
